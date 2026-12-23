@@ -1,0 +1,5 @@
+name,item,value,unit,source
+lap length,Interlagos,4.309,km,interlagos.md#Circuit
+race distance,Interlagos,71,laps,interlagos.md#Circuit
+minimum weight,car 2025,800,kg,race-rules-2025.md#Weight and fuel sample
+electric power,car 2026,350,kW,cars-2026.md#Electric power

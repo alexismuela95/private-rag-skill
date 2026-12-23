@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Private RAG: try the search</title>
+<style>
+:root { --ink:#262626; --grey:#6B6B6B; --pale:#E3E3E3; --blue:#174A7E; --light:#C9D6E4; --red:#B3402A; }
+* { box-sizing:border-box; }
+body { margin:0; background:#fff; color:var(--ink); font:16px/1.5 "Century Gothic", CenturyGothic, "Trebuchet MS", sans-serif; }
+main { max-width:1100px; margin:0 auto; padding:26px 20px 48px; }
+h1 { font-size:27px; margin:0; } h2 { font-size:17px; margin:0 0 8px; color:var(--blue); }
+p { margin:4px 0 0; color:var(--grey); max-width:76ch; }
+button, input, select { font:inherit; color:var(--ink); } button { cursor:pointer; border:1px solid #BDBDBD; background:#fff; padding:6px 16px; }
+button:hover { border-color:var(--ink); } button[aria-pressed=true] { background:var(--blue); border-color:var(--blue); color:#fff; }
+:focus-visible { outline:3px solid var(--blue); outline-offset:2px; }
+.ask { display:grid; grid-template-columns:auto minmax(0,1fr); gap:12px 18px; align-items:center; margin:22px 0 26px; }
+.ask b { font-size:15px; } .row { display:flex; gap:8px; flex-wrap:wrap; }
+select, input { width:100%; padding:8px 10px; border:1px solid #BDBDBD; background:#fff; }
+.main { position:relative; display:grid; grid-template-columns:330px minmax(0,1fr); gap:90px; align-items:start; }
+#links { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+.folder { border:1.5px solid var(--blue); padding:10px 12px 12px; margin-bottom:14px; position:relative; }
+.folder strong { color:var(--blue); } .folder span { color:var(--grey); font-size:14px; margin-left:6px; }
+.folder.locked { border-color:#BDBDBD; background:#F3F3F3; } .folder.locked strong { color:var(--grey); }
+.folder em { position:absolute; right:12px; top:10px; font-style:normal; font-size:14px; color:var(--red); }
+.tiles { display:grid; grid-template-columns:repeat(11,1fr); gap:4px; margin-top:8px; }
+.tiles i { height:28px; background:var(--light); display:grid; place-items:center; font:bold 15px Arial; color:#fff; }
+.tiles i.hit { background:var(--blue); } .locked .tiles i { background:#DADADA; }
+.piece { border-left:4px solid var(--blue); padding:2px 0 2px 14px; margin-bottom:18px; }
+.piece strong { font-size:15px; } .piece small { display:block; color:var(--grey); font-size:13px; } .piece div { margin-top:2px; }
+.piece .value { color:var(--blue); font-size:14px; }
+mark { background:none; color:var(--blue); font-weight:bold; }
+.tag { color:var(--blue); font-size:13px; font-weight:bold; margin-left:8px; }
+#message { min-height:24px; margin:0 0 14px; color:var(--ink); } #message.alert { color:var(--red); }
+section { margin-top:20px; border-top:1px solid var(--pale); padding-top:20px; }
+.methods { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:26px; margin-top:14px; }
+.methods h3 { font-size:15px; margin:0 0 6px; } .methods ol { margin:0; padding:0; list-style:none; counter-reset:n; }
+.methods li { counter-increment:n; padding:5px 8px; font-size:14px; color:var(--grey); border-bottom:1px solid var(--pale); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.methods li::before { content:counter(n) "  "; font-weight:bold; margin-right:6px; }
+.methods li.right { background:var(--blue); color:#fff; }
+.methods .none { font-size:14px; color:var(--red); padding:5px 8px; }
+[hidden] { display:none !important; }
+@media (max-width:860px) { .main { grid-template-columns:1fr; gap:14px; } #links { display:none; } .methods { grid-template-columns:1fr; gap:18px; } .ask { grid-template-columns:1fr; gap:4px; } .ask > :nth-child(odd):not(:first-child) { margin-top:8px; } main { padding:18px 14px 36px; } h1 { font-size:23px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Private RAG</h1>
+<p>A search over the documents of an invented Formula 1 team. The same question gives different results, because each reader opens only the permitted folders.</p>
+<div class="ask">
+<b>Who asks?</b><div class="row" id="readers"></div>
+<b><label for="question">What?</label></b><select id="question"></select>
+<b><label for="own">Or write words</label></b><input id="own" placeholder="For example: battery, tyre, Article 57" autocomplete="off">
+</div>
+<div class="main" id="main">
+<svg id="links" aria-hidden="true"></svg>
+<div><h2>The documents</h2><div id="folders"></div><p>Each square is a chunk of a document.</p></div>
+<div><h2>What the search finds</h2><div id="message" aria-live="polite"></div><div id="results"></div></div>
+</div>
+<section>
+<h2>Why the search uses two methods</h2>
+<p id="explain"></p>
+<div class="methods" id="methods"></div>
+</section>
+<section>
+<h2>What this page does not do</h2>
+<p>It shows the search, not the written answer. In the complete system, a language model writes the answer using only these chunks and their exact values, and cites them. The prepared questions were compared with the documents before, using the language model. The words that you write are only searched by words.</p>
+<p>This page contains the three folders, because the example is invented. With private documents, each person receives only the permitted folders, or a server verifies who is asking.</p>
+</section>
+</main>
+<script src="data.js"></script>
+<script src="search.js"></script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id), { search, tokens } = makeSearch(DATA);
+const WHO = { public: ["Public", "regulations"], team: ["Team", "race strategy"], engineer: ["Engineer", "car set-up"] };
+const NAMES = { words: "By words", meaning: "By meaning", both: "Both together" };
+let reader = "team", chosen = DATA.questions.find(q => q.question.includes("safety") || q.question.includes("seguridad"));
+
+const make = (tag, text = "", kind = "") => { const e = document.createElement(tag); e.textContent = text; e.className = kind; return e; };
+
+for (const level of DATA.levels) {
+  const b = make("button", WHO[level][0]);
+  b.onclick = () => { reader = level; show(); };
+  b.dataset.level = level;
+  $("readers").append(b);
+}
+const groups = [["About public documents", q => q.answer && q.level === "public"], ["About the race strategy (team)", q => q.answer && q.level === "team"],
+  ["About the car (engineer)", q => q.answer && q.level === "engineer"], ["The documents do not have the answer", q => !q.answer]];
+for (const [name, belongs] of groups) {
+  const g = document.createElement("optgroup"); g.label = name;
+  DATA.questions.forEach((q, i) => { if (belongs(q)) { const o = make("option", q.question); o.value = i; g.append(o); } });
+  $("question").append(g);
+}
+$("question").value = DATA.questions.indexOf(chosen);
+$("question").onchange = e => { chosen = DATA.questions[e.target.value]; $("own").value = ""; show(); };
+$("own").oninput = show;
+
+function marked(text, words) {  // the words of the question, in bold
+  const box = document.createElement("div");
+  for (const part of text.split(/([\p{L}\p{N}_]+(?:[-.][\p{L}\p{N}_]+)*)/u)) box.append(words.has(tokens(part)[0]) ? make("mark", part) : part);
+  return box;
+}
+
+function show() {
+  const own = $("own").value.trim(), q = own ? { question: own } : chosen, by = own ? "words" : "both";
+  const found = search(reader, q.question, by, q.similar), best = found.slice(0, 3), words = new Set(tokens(q.question));
+  const opened = DATA.levels.slice(0, DATA.levels.indexOf(reader) + 1);
+  const isRight = p => q.answer && p.level === q.level && p.id === q.answer;
+  for (const b of $("readers").children) b.setAttribute("aria-pressed", b.dataset.level === reader);
+
+  $("folders").replaceChildren(...DATA.levels.map(level => {
+    const open = opened.includes(level), box = make("div", "", "folder" + (open ? "" : " locked"));
+    box.append(make("strong", WHO[level][0]), make("span", WHO[level][1]));
+    if (!open) box.append(make("em", "Not opened"));
+    const tiles = make("div", "", "tiles");
+    DATA.pieces.forEach((p, i) => {
+      if (p.level !== level) return;
+      const n = best.findIndex(b => b.i === i), tile = make("i", n < 0 ? "" : n + 1, n < 0 ? "" : "hit");
+      if (n >= 0) tile.id = "tile" + n;
+      if (open) tile.title = p.place;
+      tiles.append(tile);
+    });
+    box.append(tiles);
+    return box;
+  }));
+
+  const hidden = q.answer && !opened.includes(q.level);
+  const missed = !hidden && q.answer && !best.some(isRight);
+  $("message").className = hidden || missed || (!own && !q.answer) || !best.length ? "alert" : "";
+  $("message").textContent = !best.length ? "Nothing. No permitted chunk has these words." :
+    hidden ? "The answer is in a folder that this reader cannot open. These are the closest permitted chunks." :
+    !own && !q.answer ? "No document has the answer, but a search always gives the closest chunks. The language model must say that it does not know." :
+    missed ? `The search fails here: the expected answer is in position ${found.findIndex(isRight) + 1}, and only the first three chunks are used.` : "";
+  $("results").replaceChildren(...best.map((p, n) => {
+    const box = make("div", "", "piece"), title = make("strong", `${n + 1}. ${p.place}`);
+    box.id = "piece" + n;
+    box.append(title);
+    if (isRight(p)) box.append(make("span", "Expected answer", "tag"));
+    box.append(make("small", `${p.level}/${p.file}`), marked(p.text, words));
+    for (const f of DATA.facts) if (f.level === p.level && f.source === p.id) box.append(make("div", "Exact value: " + f.text, "value"));
+    return box;
+  }));
+
+  $("explain").textContent = own ? "Only the search by words is available for the words that you write." :
+    hidden || !q.answer ? "The first five chunks of each method. There is no right chunk for this reader." : "The first five chunks of each method. When the expected answer is among them, it is in blue.";
+  $("methods").replaceChildren(...(own ? ["words"] : Object.keys(NAMES)).map(method => {
+    const box = document.createElement("div"), list = document.createElement("ol"), all = search(reader, q.question, method, q.similar);
+    all.slice(0, 5).forEach(p => { const li = make("li", p.place, isRight(p) ? "right" : ""); li.title = p.place; list.append(li); });
+    box.append(make("h3", NAMES[method]), list);
+    const place = all.findIndex(isRight);
+    if (!all.length) box.append(make("div", "No chunk has these words", "none"));
+    else if (q.answer && !hidden && (place < 0 || place > 4)) box.append(make("div", place < 0 ? "It does not find the expected answer" : `The expected answer is in position ${place + 1}`, "none"));
+    return box;
+  }));
+  links(best.length);
+}
+
+function links(count) {  // a line from each piece to its square
+  const area = $("main").getBoundingClientRect(), svg = $("links");
+  svg.replaceChildren();
+  for (let n = 0; n < count; n++) {
+    const a = $("tile" + n).getBoundingClientRect(), b = $("piece" + n).getBoundingClientRect();
+    const f = $("tile" + n).closest(".folder").getBoundingClientRect();
+    const x = f.right - area.left, y = a.top + a.height / 2 - area.top, u = b.left - area.left, v = b.top + 14 - area.top;
+    const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    path.setAttribute("d", `M${a.left + a.width / 2 - area.left},${a.bottom - area.top} v5 H${x} C${x + 50},${a.bottom - area.top + 5} ${u - 50},${v} ${u - 4},${v}`);
+    path.setAttribute("fill", "none"); path.setAttribute("stroke", "#174A7E"); path.setAttribute("stroke-width", n ? 1.2 : 2.2);
+    svg.append(path);
+  }
+}
+addEventListener("resize", () => links(document.querySelectorAll(".piece").length));
+document.fonts?.ready.then(show);
+show();
+</script>
+</body>
+</html>

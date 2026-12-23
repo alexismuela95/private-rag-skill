@@ -1,0 +1,6 @@
+name,item,value,unit,source
+angle,front wing,24.5,degrees,car-setup.md#Wings
+ride height,front,31,mm,car-setup.md#Ride height
+brake balance,front,56.5,%,car-setup.md#Brakes
+temperature limit,left rear brake,980,degrees,known-problems.md#Rear brake
+gain per lap,floor F-22,0.18,s,next-upgrade.md#New floor

@@ -1,0 +1,6 @@
+name,item,value,unit,source
+first stop,main plan,23,lap,race-plan.md#Main plan
+second stop,main plan,48,lap,race-plan.md#Main plan
+wear,medium tyre,0.08,s per lap,tyre-report.md#Medium tyre
+wear,hard tyre,0.05,s per lap,tyre-report.md#Hard tyre
+time lost,pit stop,21.5,s,tyre-report.md#Pit stop time

@@ -1,0 +1,4 @@
+mode,average
+Exact search,10.0
+HNSW index,0.5
+HNSW with iterative scan,10.0

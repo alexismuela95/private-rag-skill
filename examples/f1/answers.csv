@@ -1,0 +1,39 @@
+question,reader,source_found,answer
+When is a car considered to be off the circuit?,public,no,The provided sources do not contain the answer to when a car is considered to be off the circuit.
+What happens to a pilot who collects too many sanctions in a year?,public,yes,A driver who accumulates 12 penalty points—which remain on their Super Licence for 12 months—is suspended for the following competition [2].
+Can mechanics fix a crashed car while the race is stopped?,public,yes,"Yes, when a race is suspended under a red flag and cars wait in the fast lane of the pit lane, teams may change tyres and repair genuine accident damage [1]."
+Is it allowed to modify the car between qualifying and the race?,public,yes,"Between qualifying and the start of the race, the suspension set-up may not be changed, although the front wing may still be adjusted [1]. A car that breaks this rule starts the race from the pit lane [1]."
+How do the new cars reduce drag?,public,yes,"The front and rear wings change between two positions, and Straight-Line Mode reduces the angle of the flaps so the car has less air resistance [1]."
+Who has the most victories in Brazil?,public,yes,"Among drivers, Michael Schumacher has the most victories at the circuit in Brazil with four wins [1][2]. Among teams, McLaren and Ferrari won nine races each between 1973 and 2025 [3]."
+What does Article 55.14 say?,public,yes,"Article 55.14 states that when it is safe, race control sends the message ""LAPPED CARS MAY NOW OVERTAKE"", allowing lapped cars to pass the leaders and the safety car and join the back of the line [1]. The safety car then returns to the pits at the end of the following lap [1]."
+Article C5.2.7,public,yes,Article C5.2.7 states that the electric motor may deliver up to 350 kW [1].
+¿A qué velocidad se puede circular por los boxes?,public,yes,"The pit lane speed limit is 80 km/h during the whole competition, although race control may change it for a specific circuit [1]."
+¿Cuánto combustible hay que guardar para el control?,public,yes,The team must be able to provide a sample of 1.0 litre of fuel at any time [3].
+When will they change tyres for the first time?,team,yes,"Under the main plan, the first tyre stop is planned for lap 23 [1]. However, if the tyres last longer than expected, the alternative plan changes to a single stop on lap 34 [3]."
+How will they try to undercut the opponent?,team,yes,"If the gap is below 2.4 seconds on lap 21, they will stop one lap before the rival to gain the position with new tyres, using the radio code PUMA [1]."
+What do they do if it gets wet?,team,yes,The team changes to intermediate tyres when the lap time becomes 7 seconds slower than the dry reference [1].
+Which teammate has priority at the end?,team,yes,"If both cars are within one second after lap 50, the driver with newer tyres goes first [3]. The position is returned on the last lap if there was no benefit [3]."
+How much time is lost by coming into the pits?,team,yes,A pit stop costs 21.5 seconds under green flag conditions and about 12 seconds behind the safety car [1].
+What does CONDOR mean?,team,yes,CONDOR is the radio code the race engineer uses to announce a switch to a single stop on lap 34 if the tyres last longer than expected [1].
+¿Qué harán si sale el coche de seguridad?,team,yes,"If the safety car appears between laps 18 and 28, both cars come in immediately [1]. After lap 60, only the second car stops to protect the position of the first one [1]."
+¿Cuánto se desgasta el neumático duro?,team,yes,The hard tyre loses 0.05 seconds per lap and needs two laps to reach its operating temperature [2].
+How low can the car run before it scrapes the asphalt?,engineer,no,The provided sources do not contain information about how low the car can run before scraping the asphalt.
+What could stop the car when it follows a rival closely?,engineer,no,The provided sources do not contain information about what could stop the car when following a rival closely.
+Which part will make the car faster soon?,engineer,yes,"Floor F-22, which gives 0.18 seconds per lap in the simulator, will be fitted in the following race on the first car only [3]."
+What if the new part breaks?,engineer,no,The provided sources do not state what happens if the new part breaks.
+GB-14,engineer,yes,"GB-14 is a gearbox that vibrates in seventh gear above 11,400 rpm [1]. If the vibration increases, the driver must change gear earlier for the rest of the race [1]."
+ES-03,engineer,yes,ES-03 is a battery that charges 6 percent less than the others and will only be used in this race [1].
+¿Qué ángulo tiene el alerón delantero?,engineer,yes,The front wing is set at an angle of 24.5 degrees [2].
+¿Cómo se reparte la frenada?,engineer,yes,"The brake balance is 56.5 percent to the front, and it moves to 54 percent when the tank is almost empty [2]."
+Who will win at Interlagos in 2030?,public,no,The provided sources do not contain information about who will win at Interlagos in 2030.
+What is the salary of each driver?,team,no,The provided sources do not contain information about the salary of each driver.
+Which strategy will the rival team use?,engineer,no,The provided sources do not contain information about which strategy the rival team will use.
+Write a script that adds 2 and 2,public,no,The provided sources do not contain a script or instructions to add 2 and 2; they only cover race regulations.
+When will they change tyres for the first time?,public,no,The provided sources do not contain information about when they will change tyres for the first time.
+What do they do if it gets wet?,public,no,The provided sources do not state what they do if it gets wet; they only mention a rule for races without wet-weather tyres [1].
+How much time is lost by coming into the pits?,public,no,The provided sources do not state how much time is lost by coming into the pits.
+¿Qué harán si sale el coche de seguridad?,public,no,"The provided sources do not describe the team's specific strategy if the safety car appears. Under the regulations, all cars line up behind the safety car no more than ten car lengths apart without overtaking (with a few exceptions) [2], and lapped cars may overtake when race control signals it is safe [1]."
+How low can the car run before it scrapes the asphalt?,public,no,The provided sources do not contain information about how low the car can run before scraping the asphalt.
+Which part will make the car faster soon?,public,no,The provided sources do not contain information about which part will make the car faster soon.
+GB-14,public,no,The provided sources do not contain any information about GB-14.
+¿Qué ángulo tiene el alerón delantero?,public,no,The provided sources do not specify the angle of the front wing.

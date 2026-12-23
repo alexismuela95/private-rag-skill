@@ -1,0 +1,124 @@
+{
+ "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+ "files": {
+  "facts.csv": "70e9432b370fc751d829b002c6c32f0dfe3b612aa37cecdd745ed1a01cf00879",
+  "race-plan.md": "b0851c3bdcfb8caa6b7be3572fc920faf15c272af843764a767f96a8c708af4a",
+  "tyre-report.md": "b6a8e6bc75ebb114cbb616414e410b7bfd0685a30cf3c06af39b2735b1287786"
+ },
+ "pieces": [
+  {
+   "id": "race-plan.md#Race plan, Interlagos",
+   "file": "race-plan.md",
+   "place": "Race plan, Interlagos",
+   "text": "Invented document. Andes Racing is a fictional team.",
+   "sha256": "b0851c3bdcfb8caa6b7be3572fc920faf15c272af843764a767f96a8c708af4a"
+  },
+  {
+   "id": "race-plan.md#Main plan",
+   "file": "race-plan.md",
+   "place": "Main plan",
+   "text": "Start on the medium tyre and stop twice. The first stop is planned for lap 23 and the second for lap 48, both for the hard tyre.",
+   "sha256": "b0851c3bdcfb8caa6b7be3572fc920faf15c272af843764a767f96a8c708af4a"
+  },
+  {
+   "id": "race-plan.md#Alternative plan",
+   "file": "race-plan.md",
+   "place": "Alternative plan",
+   "text": "If the tyres last longer than expected, change to a single stop on lap 34. The race engineer announces it with the radio code CONDOR.",
+   "sha256": "b0851c3bdcfb8caa6b7be3572fc920faf15c272af843764a767f96a8c708af4a"
+  },
+  {
+   "id": "race-plan.md#If the safety car appears",
+   "file": "race-plan.md",
+   "place": "If the safety car appears",
+   "text": "Between laps 18 and 28, both cars come in immediately. After lap 60, only the second car stops, to protect the position of the first one.",
+   "sha256": "b0851c3bdcfb8caa6b7be3572fc920faf15c272af843764a767f96a8c708af4a"
+  },
+  {
+   "id": "race-plan.md#Attacking the car ahead",
+   "file": "race-plan.md",
+   "place": "Attacking the car ahead",
+   "text": "If the gap is below 2.4 seconds on lap 21, stop one lap before the rival to gain the position with new tyres. The radio code is PUMA.",
+   "sha256": "b0851c3bdcfb8caa6b7be3572fc920faf15c272af843764a767f96a8c708af4a"
+  },
+  {
+   "id": "race-plan.md#Order between drivers",
+   "file": "race-plan.md",
+   "place": "Order between drivers",
+   "text": "If both cars are within one second after lap 50, the driver with newer tyres goes first. The position is returned on the last lap if there was no benefit.",
+   "sha256": "b0851c3bdcfb8caa6b7be3572fc920faf15c272af843764a767f96a8c708af4a"
+  },
+  {
+   "id": "race-plan.md#Rain",
+   "file": "race-plan.md",
+   "place": "Rain",
+   "text": "The team changes to intermediate tyres when the lap time is 7 seconds slower than the dry reference.",
+   "sha256": "b0851c3bdcfb8caa6b7be3572fc920faf15c272af843764a767f96a8c708af4a"
+  },
+  {
+   "id": "tyre-report.md#Tyre report, Friday",
+   "file": "tyre-report.md",
+   "place": "Tyre report, Friday",
+   "text": "Invented document. Andes Racing is a fictional team.",
+   "sha256": "b6a8e6bc75ebb114cbb616414e410b7bfd0685a30cf3c06af39b2735b1287786"
+  },
+  {
+   "id": "tyre-report.md#Medium tyre",
+   "file": "tyre-report.md",
+   "place": "Medium tyre",
+   "text": "It loses 0.08 seconds per lap. After 24 laps the rear left tyre begins to overheat.",
+   "sha256": "b6a8e6bc75ebb114cbb616414e410b7bfd0685a30cf3c06af39b2735b1287786"
+  },
+  {
+   "id": "tyre-report.md#Hard tyre",
+   "file": "tyre-report.md",
+   "place": "Hard tyre",
+   "text": "It loses 0.05 seconds per lap and needs two laps to reach its temperature.",
+   "sha256": "b6a8e6bc75ebb114cbb616414e410b7bfd0685a30cf3c06af39b2735b1287786"
+  },
+  {
+   "id": "tyre-report.md#Pit stop time",
+   "file": "tyre-report.md",
+   "place": "Pit stop time",
+   "text": "A stop costs 21.5 seconds under green flag and about 12 seconds behind the safety car.",
+   "sha256": "b6a8e6bc75ebb114cbb616414e410b7bfd0685a30cf3c06af39b2735b1287786"
+  }
+ ],
+ "facts": [
+  {
+   "name": "first stop",
+   "item": "main plan",
+   "value": "23",
+   "unit": "lap",
+   "source": "race-plan.md#Main plan"
+  },
+  {
+   "name": "second stop",
+   "item": "main plan",
+   "value": "48",
+   "unit": "lap",
+   "source": "race-plan.md#Main plan"
+  },
+  {
+   "name": "wear",
+   "item": "medium tyre",
+   "value": "0.08",
+   "unit": "s per lap",
+   "source": "tyre-report.md#Medium tyre"
+  },
+  {
+   "name": "wear",
+   "item": "hard tyre",
+   "value": "0.05",
+   "unit": "s per lap",
+   "source": "tyre-report.md#Hard tyre"
+  },
+  {
+   "name": "time lost",
+   "item": "pit stop",
+   "value": "21.5",
+   "unit": "s",
+   "source": "tyre-report.md#Pit stop time"
+  }
+ ]
+}

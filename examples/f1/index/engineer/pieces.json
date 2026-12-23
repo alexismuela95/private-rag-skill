@@ -1,0 +1,125 @@
+{
+ "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+ "files": {
+  "car-setup.md": "9c094e0c175eb4c6a3ae1aa5b7e70a7688c052a66ee36c26a048e9cff3aaf6f3",
+  "facts.csv": "636b02607d21160520ff710df9755d69ab78ba02c5435db147e4f6e3ce9528bc",
+  "known-problems.md": "c53ac8e9cbd51039257f468dc272bafe91535bd375f954782fa9cb05ab66f296",
+  "next-upgrade.md": "238ba2fd507a9ea3d0de01e48b1ac12b147bcf401af423e9661f3ff328b59e2d"
+ },
+ "pieces": [
+  {
+   "id": "car-setup.md#Car set-up AR-07",
+   "file": "car-setup.md",
+   "place": "Car set-up AR-07",
+   "text": "Invented document. The values are not from a real car.",
+   "sha256": "9c094e0c175eb4c6a3ae1aa5b7e70a7688c052a66ee36c26a048e9cff3aaf6f3"
+  },
+  {
+   "id": "car-setup.md#Wings",
+   "file": "car-setup.md",
+   "place": "Wings",
+   "text": "Front wing at 24.5 degrees and rear wing at 17 degrees. The car is slower on the straight, but more stable in the middle sector.",
+   "sha256": "9c094e0c175eb4c6a3ae1aa5b7e70a7688c052a66ee36c26a048e9cff3aaf6f3"
+  },
+  {
+   "id": "car-setup.md#Ride height",
+   "file": "car-setup.md",
+   "place": "Ride height",
+   "text": "Front at 31 mm and rear at 62 mm. Below 29 mm the floor touches the ground at the end of the straight.",
+   "sha256": "9c094e0c175eb4c6a3ae1aa5b7e70a7688c052a66ee36c26a048e9cff3aaf6f3"
+  },
+  {
+   "id": "car-setup.md#Brakes",
+   "file": "car-setup.md",
+   "place": "Brakes",
+   "text": "The balance is 56.5 percent to the front. It moves to 54 percent when the tank is almost empty.",
+   "sha256": "9c094e0c175eb4c6a3ae1aa5b7e70a7688c052a66ee36c26a048e9cff3aaf6f3"
+  },
+  {
+   "id": "known-problems.md#Known problems, car AR-07",
+   "file": "known-problems.md",
+   "place": "Known problems, car AR-07",
+   "text": "Invented document. The values are not from a real car.",
+   "sha256": "c53ac8e9cbd51039257f468dc272bafe91535bd375f954782fa9cb05ab66f296"
+  },
+  {
+   "id": "known-problems.md#Gearbox",
+   "file": "known-problems.md",
+   "place": "Gearbox",
+   "text": "Gearbox GB-14 vibrates in seventh gear above 11,400 rpm. If the vibration increases, the driver must change gear earlier for the rest of the race.",
+   "sha256": "c53ac8e9cbd51039257f468dc272bafe91535bd375f954782fa9cb05ab66f296"
+  },
+  {
+   "id": "known-problems.md#Rear brake",
+   "file": "known-problems.md",
+   "place": "Rear brake",
+   "text": "The left rear brake exceeds 980 degrees after five laps close to another car. The driver must leave more space or it may fail.",
+   "sha256": "c53ac8e9cbd51039257f468dc272bafe91535bd375f954782fa9cb05ab66f296"
+  },
+  {
+   "id": "known-problems.md#Battery",
+   "file": "known-problems.md",
+   "place": "Battery",
+   "text": "Battery ES-03 charges 6 percent less than the others. It will be used only in this race.",
+   "sha256": "c53ac8e9cbd51039257f468dc272bafe91535bd375f954782fa9cb05ab66f296"
+  },
+  {
+   "id": "next-upgrade.md#Next upgrade",
+   "file": "next-upgrade.md",
+   "place": "Next upgrade",
+   "text": "Invented document. The values are not from a real car.",
+   "sha256": "238ba2fd507a9ea3d0de01e48b1ac12b147bcf401af423e9661f3ff328b59e2d"
+  },
+  {
+   "id": "next-upgrade.md#New floor",
+   "file": "next-upgrade.md",
+   "place": "New floor",
+   "text": "Floor F-22 gives 0.18 seconds per lap in the simulator. It will be fitted in the following race, and only on the first car.",
+   "sha256": "238ba2fd507a9ea3d0de01e48b1ac12b147bcf401af423e9661f3ff328b59e2d"
+  },
+  {
+   "id": "next-upgrade.md#Risk",
+   "file": "next-upgrade.md",
+   "place": "Risk",
+   "text": "Only one unit exists. If it is damaged, the team returns to floor F-20.",
+   "sha256": "238ba2fd507a9ea3d0de01e48b1ac12b147bcf401af423e9661f3ff328b59e2d"
+  }
+ ],
+ "facts": [
+  {
+   "name": "angle",
+   "item": "front wing",
+   "value": "24.5",
+   "unit": "degrees",
+   "source": "car-setup.md#Wings"
+  },
+  {
+   "name": "ride height",
+   "item": "front",
+   "value": "31",
+   "unit": "mm",
+   "source": "car-setup.md#Ride height"
+  },
+  {
+   "name": "brake balance",
+   "item": "front",
+   "value": "56.5",
+   "unit": "%",
+   "source": "car-setup.md#Brakes"
+  },
+  {
+   "name": "temperature limit",
+   "item": "left rear brake",
+   "value": "980",
+   "unit": "degrees",
+   "source": "known-problems.md#Rear brake"
+  },
+  {
+   "name": "gain per lap",
+   "item": "floor F-22",
+   "value": "0.18",
+   "unit": "s",
+   "source": "next-upgrade.md#New floor"
+  }
+ ]
+}

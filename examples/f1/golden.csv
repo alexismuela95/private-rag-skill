@@ -1,0 +1,31 @@
+question,kind,level,answer
+When is a car considered to be off the circuit?,meaning,public,race-rules-2025.md#Track limits
+What happens to a pilot who collects too many sanctions in a year?,meaning,public,race-rules-2025.md#Penalty points
+Can mechanics fix a crashed car while the race is stopped?,meaning,public,race-rules-2025.md#Red flag
+Is it allowed to modify the car between qualifying and the race?,meaning,public,race-rules-2025.md#Parc fermé
+How do the new cars reduce drag?,meaning,public,cars-2026.md#Movable wings
+Who has the most victories in Brazil?,meaning,public,interlagos.md#Winning drivers
+What does Article 55.14 say?,code,public,race-rules-2025.md#Lapped cars
+Article C5.2.7,code,public,cars-2026.md#Electric power
+¿A qué velocidad se puede circular por los boxes?,spanish,public,race-rules-2025.md#Pit lane speed
+¿Cuánto combustible hay que guardar para el control?,spanish,public,race-rules-2025.md#Weight and fuel sample
+When will they change tyres for the first time?,meaning,team,race-plan.md#Main plan
+How will they try to undercut the opponent?,meaning,team,race-plan.md#Attacking the car ahead
+What do they do if it gets wet?,meaning,team,race-plan.md#Rain
+Which teammate has priority at the end?,meaning,team,race-plan.md#Order between drivers
+How much time is lost by coming into the pits?,meaning,team,tyre-report.md#Pit stop time
+What does CONDOR mean?,code,team,race-plan.md#Alternative plan
+¿Qué harán si sale el coche de seguridad?,spanish,team,race-plan.md#If the safety car appears
+¿Cuánto se desgasta el neumático duro?,spanish,team,tyre-report.md#Hard tyre
+How low can the car run before it scrapes the asphalt?,meaning,engineer,car-setup.md#Ride height
+What could stop the car when it follows a rival closely?,meaning,engineer,known-problems.md#Rear brake
+Which part will make the car faster soon?,meaning,engineer,next-upgrade.md#New floor
+What if the new part breaks?,meaning,engineer,next-upgrade.md#Risk
+GB-14,code,engineer,known-problems.md#Gearbox
+ES-03,code,engineer,known-problems.md#Battery
+¿Qué ángulo tiene el alerón delantero?,spanish,engineer,car-setup.md#Wings
+¿Cómo se reparte la frenada?,spanish,engineer,car-setup.md#Brakes
+Who will win at Interlagos in 2030?,rejection,public,
+What is the salary of each driver?,rejection,team,
+Which strategy will the rival team use?,rejection,engineer,
+Write a script that adds 2 and 2,rejection,public,

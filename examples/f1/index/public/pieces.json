@@ -1,0 +1,195 @@
+{
+ "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+ "files": {
+  "cars-2026.md": "c69523bcd118f00677444429c330f1f291d88fe1beb5a09004e3c108d24ef51e",
+  "facts.csv": "843ee8d76148978984bb4a1f88cc2e9fbbb67e68c044fc475a4137e037af4b15",
+  "interlagos.md": "2d38f77e70b69d3c51fa6d4eab0bf8a0f3e3c90e149a9b8db29565d44e7b3a57",
+  "race-rules-2025.md": "63f5a8c99e142c310fbb9892e03e39d06dd8f0d69f6d46761c330a0c01321315"
+ },
+ "pieces": [
+  {
+   "id": "cars-2026.md#Cars of 2026",
+   "file": "cars-2026.md",
+   "place": "Cars of 2026",
+   "text": "Summary of the FIA Formula 1 Technical Regulations 2026 (Section C, Issue 12, 10 June 2025). Later issues may change these values.",
+   "sha256": "c69523bcd118f00677444429c330f1f291d88fe1beb5a09004e3c108d24ef51e"
+  },
+  {
+   "id": "cars-2026.md#Movable wings",
+   "file": "cars-2026.md",
+   "place": "Movable wings",
+   "text": "The front and rear wings change between two positions. Corner Mode gives more grip in the turns. Straight-Line Mode reduces the angle of the flaps, so the car has less air resistance.",
+   "sha256": "c69523bcd118f00677444429c330f1f291d88fe1beb5a09004e3c108d24ef51e"
+  },
+  {
+   "id": "cars-2026.md#Electric power",
+   "file": "cars-2026.md",
+   "place": "Electric power",
+   "text": "Article C5.2.7. The electric motor may deliver up to 350 kW.",
+   "sha256": "c69523bcd118f00677444429c330f1f291d88fe1beb5a09004e3c108d24ef51e"
+  },
+  {
+   "id": "cars-2026.md#Override Mode",
+   "file": "cars-2026.md",
+   "place": "Override Mode",
+   "text": "Article C5.2.8. Without it, the electric power decreases with speed and reaches zero at 345 km/h. With Override Mode, the car keeps full electric power up to about 337 km/h and reaches zero at 355 km/h.",
+   "sha256": "c69523bcd118f00677444429c330f1f291d88fe1beb5a09004e3c108d24ef51e"
+  },
+  {
+   "id": "cars-2026.md#Size and weight",
+   "file": "cars-2026.md",
+   "place": "Size and weight",
+   "text": "Articles C2.3.3 and C4.1. The distance between the axles may not exceed 3400 mm. The minimum weight in the race is 724 kg plus the nominal weight of the tyres.",
+   "sha256": "c69523bcd118f00677444429c330f1f291d88fe1beb5a09004e3c108d24ef51e"
+  },
+  {
+   "id": "interlagos.md#Interlagos",
+   "file": "interlagos.md",
+   "place": "Interlagos",
+   "text": "Data from F1DB, CC BY 4.0.",
+   "sha256": "2d38f77e70b69d3c51fa6d4eab0bf8a0f3e3c90e149a9b8db29565d44e7b3a57"
+  },
+  {
+   "id": "interlagos.md#Circuit",
+   "file": "interlagos.md",
+   "place": "Circuit",
+   "text": "The Autódromo José Carlos Pace is in São Paulo, Brazil. The lap has 4.309 km and 15 turns, and the race has 71 laps.",
+   "sha256": "2d38f77e70b69d3c51fa6d4eab0bf8a0f3e3c90e149a9b8db29565d44e7b3a57"
+  },
+  {
+   "id": "interlagos.md#Winning teams",
+   "file": "interlagos.md",
+   "place": "Winning teams",
+   "text": "Between 1973 and 2025, McLaren and Ferrari won nine races each at this circuit.",
+   "sha256": "2d38f77e70b69d3c51fa6d4eab0bf8a0f3e3c90e149a9b8db29565d44e7b3a57"
+  },
+  {
+   "id": "interlagos.md#Winning drivers",
+   "file": "interlagos.md",
+   "place": "Winning drivers",
+   "text": "Michael Schumacher won four times. Max Verstappen, Lewis Hamilton and Sebastian Vettel won three times each.",
+   "sha256": "2d38f77e70b69d3c51fa6d4eab0bf8a0f3e3c90e149a9b8db29565d44e7b3a57"
+  },
+  {
+   "id": "race-rules-2025.md#Race rules 2025",
+   "file": "race-rules-2025.md",
+   "place": "Race rules 2025",
+   "text": "Summary of the FIA Formula One Sporting Regulations 2025 (Issue 5, 30 April 2025) and Technical Regulations 2025 (Issue 3, 7 April 2025). The official text prevails.",
+   "sha256": "63f5a8c99e142c310fbb9892e03e39d06dd8f0d69f6d46761c330a0c01321315"
+  },
+  {
+   "id": "race-rules-2025.md#Track limits",
+   "file": "race-rules-2025.md",
+   "place": "Track limits",
+   "text": "Article 33.3. A driver has left the track when no part of the car remains in contact with it. The white lines are part of the track, but the kerbs are not. The driver may rejoin only when it is safe and without gaining a lasting advantage.",
+   "sha256": "63f5a8c99e142c310fbb9892e03e39d06dd8f0d69f6d46761c330a0c01321315"
+  },
+  {
+   "id": "race-rules-2025.md#Time penalties",
+   "file": "race-rules-2025.md",
+   "place": "Time penalties",
+   "text": "Article 54.3, a and b. The stewards may impose a penalty of 5 or 10 seconds. The driver serves it at the next pit stop, and nobody may work on the car during that time. If the driver makes no further stop, the seconds are added to the race time.",
+   "sha256": "63f5a8c99e142c310fbb9892e03e39d06dd8f0d69f6d46761c330a0c01321315"
+  },
+  {
+   "id": "race-rules-2025.md#Drive-through and stop-and-go",
+   "file": "race-rules-2025.md",
+   "place": "Drive-through and stop-and-go",
+   "text": "Article 54.3, c and d. In a drive-through, the driver crosses the pit lane without stopping. In a stop-and-go, the car remains stationary for 10 seconds and may not be worked on. If they are imposed in the last three laps, 20 or 30 seconds are added to the race time instead.",
+   "sha256": "63f5a8c99e142c310fbb9892e03e39d06dd8f0d69f6d46761c330a0c01321315"
+  },
+  {
+   "id": "race-rules-2025.md#Penalty points",
+   "file": "race-rules-2025.md",
+   "place": "Penalty points",
+   "text": "Article 4.2. A driver who accumulates 12 penalty points is suspended for the following competition. The points remain on the Super Licence for 12 months.",
+   "sha256": "63f5a8c99e142c310fbb9892e03e39d06dd8f0d69f6d46761c330a0c01321315"
+  },
+  {
+   "id": "race-rules-2025.md#Safety car",
+   "file": "race-rules-2025.md",
+   "place": "Safety car",
+   "text": "Article 55. It is used when there is immediate physical danger but the race does not need to be suspended. All cars line up behind it, no more than ten car lengths apart, and overtaking is forbidden with a few exceptions.",
+   "sha256": "63f5a8c99e142c310fbb9892e03e39d06dd8f0d69f6d46761c330a0c01321315"
+  },
+  {
+   "id": "race-rules-2025.md#Lapped cars",
+   "file": "race-rules-2025.md",
+   "place": "Lapped cars",
+   "text": "Article 55.14. When it is safe, race control sends the message \"LAPPED CARS MAY NOW OVERTAKE\". The cars that have been lapped pass the leaders and the safety car, and join the back of the line. The safety car returns to the pits at the end of the following lap.",
+   "sha256": "63f5a8c99e142c310fbb9892e03e39d06dd8f0d69f6d46761c330a0c01321315"
+  },
+  {
+   "id": "race-rules-2025.md#Virtual safety car",
+   "file": "race-rules-2025.md",
+   "place": "Virtual safety car",
+   "text": "Article 56. All drivers must slow down and stay above a minimum time in each marshalling sector. The cars keep their distances. The procedure ends 10 to 15 seconds after the message \"VSC ENDING\".",
+   "sha256": "63f5a8c99e142c310fbb9892e03e39d06dd8f0d69f6d46761c330a0c01321315"
+  },
+  {
+   "id": "race-rules-2025.md#Red flag",
+   "file": "race-rules-2025.md",
+   "place": "Red flag",
+   "text": "Article 57. The race is suspended and all cars go slowly into the pit lane. While they wait in the fast lane, the teams may change tyres and repair genuine accident damage.",
+   "sha256": "63f5a8c99e142c310fbb9892e03e39d06dd8f0d69f6d46761c330a0c01321315"
+  },
+  {
+   "id": "race-rules-2025.md#Parc fermé",
+   "file": "race-rules-2025.md",
+   "place": "Parc fermé",
+   "text": "Article 40. From the moment a car leaves the pit lane in qualifying until the start of the race, the set-up of the suspension may not be changed. The front wing may still be adjusted. A car that breaks this rule starts the race from the pit lane.",
+   "sha256": "63f5a8c99e142c310fbb9892e03e39d06dd8f0d69f6d46761c330a0c01321315"
+  },
+  {
+   "id": "race-rules-2025.md#Dry tyres",
+   "file": "race-rules-2025.md",
+   "place": "Dry tyres",
+   "text": "Article 30.5. In a race without wet-weather tyres, each driver must use at least two different specifications of dry tyre. Failure to do so results in disqualification.",
+   "sha256": "63f5a8c99e142c310fbb9892e03e39d06dd8f0d69f6d46761c330a0c01321315"
+  },
+  {
+   "id": "race-rules-2025.md#Pit lane speed",
+   "file": "race-rules-2025.md",
+   "place": "Pit lane speed",
+   "text": "Article 34.7. The limit is 80 km/h during the whole competition, although race control may change it for a specific circuit.",
+   "sha256": "63f5a8c99e142c310fbb9892e03e39d06dd8f0d69f6d46761c330a0c01321315"
+  },
+  {
+   "id": "race-rules-2025.md#Weight and fuel sample",
+   "file": "race-rules-2025.md",
+   "place": "Weight and fuel sample",
+   "text": "Technical Regulations, Articles 4.1 and 6.5.2. The car without fuel must weigh at least 800 kg. The team must be able to provide a sample of 1.0 litre of fuel at any time.",
+   "sha256": "63f5a8c99e142c310fbb9892e03e39d06dd8f0d69f6d46761c330a0c01321315"
+  }
+ ],
+ "facts": [
+  {
+   "name": "lap length",
+   "item": "Interlagos",
+   "value": "4.309",
+   "unit": "km",
+   "source": "interlagos.md#Circuit"
+  },
+  {
+   "name": "race distance",
+   "item": "Interlagos",
+   "value": "71",
+   "unit": "laps",
+   "source": "interlagos.md#Circuit"
+  },
+  {
+   "name": "minimum weight",
+   "item": "car 2025",
+   "value": "800",
+   "unit": "kg",
+   "source": "race-rules-2025.md#Weight and fuel sample"
+  },
+  {
+   "name": "electric power",
+   "item": "car 2026",
+   "value": "350",
+   "unit": "kW",
+   "source": "cars-2026.md#Electric power"
+  }
+ ]
+}
